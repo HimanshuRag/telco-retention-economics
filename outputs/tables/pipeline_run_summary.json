@@ -1,0 +1,5 @@
+{
+  "raw_rows_loaded": 7043,
+  "sql_exports": 29,
+  "database": "data/processed/telco_retention.db"
+}

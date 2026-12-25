@@ -1,0 +1,3 @@
+payment_channel,customers,churned_customers,churn_rate_pct,mrr,churned_mrr_lost,arpu
+Auto-pay,3066,490,15.9817,204977.3,38038.5,66.855
+Manual,3977,1379,34.6744,251139.3,101092.35,63.1479

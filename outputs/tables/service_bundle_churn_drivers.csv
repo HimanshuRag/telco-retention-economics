@@ -1,0 +1,13 @@
+service,status,customers,churned_customers,churn_rate_pct,arpu,churned_mrr_lost
+Device protection,No,3095,1211,39.1276,70.6011,88752.25
+Device protection,Yes,2422,545,22.5021,84.8223,48077.0
+Online backup,No,3088,1233,39.9288,71.938,91873.85
+Online backup,Yes,2429,523,21.5315,83.0816,44955.4
+Online security,No,3498,1461,41.7667,75.6931,112762.75
+Online security,Yes,2019,295,14.6112,78.8387,24066.5
+Streaming TV,No,2810,942,33.5231,65.3877,63164.4
+Streaming TV,Yes,2707,814,30.0702,88.7367,73664.85
+Streaming movies,No,2785,938,33.6804,65.4341,63263.55
+Streaming movies,Yes,2732,818,29.9414,88.4757,73565.7
+Tech support,No,3473,1446,41.6355,74.5867,110709.8
+Tech support,Yes,2044,310,15.1663,80.6801,26119.45
