@@ -1,0 +1,4 @@
+intervention_id,portfolio_priority,assigned_active_customers,assigned_active_mrr,assigned_active_arpu,baseline_churn_rate_pct_from_full_segment,standalone_eligible_active_customers
+A,3,1118,81666.25,73.0467,45.2854,1294
+B,2,168,13853.8,82.4631,69.7304,247
+C,1,98,7737.15,78.9505,77.1562,98
