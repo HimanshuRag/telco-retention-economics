@@ -1,0 +1,4 @@
+contract,customers,churned_customers,churn_rate_pct,mrr,churned_mrr_lost,active_mrr,arpu,share_of_churned_mrr_pct
+Month-to-month,3875,1655,42.7097,257294.15,120847.1,136447.05,66.3985,86.8586
+One year,1473,166,11.2695,95816.6,14118.45,81698.15,65.0486,10.1476
+Two year,1695,48,2.8319,103005.85,4165.3,98840.55,60.7704,2.9938

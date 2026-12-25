@@ -1,0 +1,5 @@
+payment_method,payment_channel,customers,churned_customers,churn_rate_pct,mrr,churned_mrr_lost,arpu,share_of_churned_mrr_pct
+Electronic check,Manual,2365,1071,45.2854,180345.0,84288.75,76.2558,60.5824
+Bank transfer (automatic),Auto-pay,1544,258,16.7098,103745.45,20091.9,67.1926,14.441
+Credit card (automatic),Auto-pay,1522,232,15.2431,101231.85,17946.6,66.5124,12.8991
+Mailed check,Manual,1612,308,19.1067,70794.3,16803.6,43.9171,12.0776
