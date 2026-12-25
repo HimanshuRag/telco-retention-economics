@@ -1,0 +1,2 @@
+intervention_id,intervention_name,segment_customers,eligible_active_customers,churned_customers,baseline_churn_rate_pct,eligible_active_mrr,eligible_active_arpu,churned_mrr_lost
+C,Fiber-optic first-90-day onboarding and support bundle,429,98,331,77.1562,7737.15,78.9505,26290.55

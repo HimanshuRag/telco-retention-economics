@@ -1,0 +1,5 @@
+tenure_window,internet_service,customers,churned_customers,snapshot_churn_share_pct,churned_mrr_lost
+Tenure 0-3 months,DSL,370,194,52.4324,8560.25
+Tenure 4+ months,DSL,2051,265,12.9205,13968.95
+Tenure 0-3 months,Fiber optic,434,333,76.7281,26465.1
+Tenure 4+ months,Fiber optic,2662,964,36.2134,87834.95

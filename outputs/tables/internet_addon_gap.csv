@@ -1,0 +1,7 @@
+internet_service,protection_bundle,customers,churned_customers,churn_rate_pct,arpu,churned_mrr_lost
+DSL,Neither support nor security,788,279,35.4061,47.5116,12334.8
+DSL,One of support or security,908,134,14.7577,58.6242,7251.6
+DSL,Both support and security,725,46,6.3448,68.9592,2942.8
+Fiber optic,Neither support nor security,1765,971,55.0142,86.0984,82817.75
+Fiber optic,One of support or security,957,273,28.5266,95.901,25915.85
+Fiber optic,Both support and security,374,53,14.1711,105.7309,5566.45

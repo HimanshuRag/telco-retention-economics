@@ -1,0 +1,10 @@
+intervention_id,intervention_name,scenario,adoption_rate,relative_churn_reduction,cost_type,unit_incentive_cost,discount_rate,contribution_margin,horizon_months,assumption_source
+A,Electronic-check to auto-pay migration incentive,conservative,0.25,0.1,one_time_credit,15.0,,0.6,12,"BA modeling assumption, not present in the IBM Telco Customer Churn dataset"
+A,Electronic-check to auto-pay migration incentive,base,0.4,0.18,one_time_credit,15.0,,0.6,12,"BA modeling assumption, not present in the IBM Telco Customer Churn dataset"
+A,Electronic-check to auto-pay migration incentive,upside,0.55,0.25,one_time_credit,15.0,,0.6,12,"BA modeling assumption, not present in the IBM Telco Customer Churn dataset"
+B,Month-to-month to one-year upgrade for high-ARPU early-tenure customers,conservative,0.15,0.2,term_discount,,0.1,0.6,12,"BA modeling assumption, not present in the IBM Telco Customer Churn dataset"
+B,Month-to-month to one-year upgrade for high-ARPU early-tenure customers,base,0.25,0.3,term_discount,,0.1,0.6,12,"BA modeling assumption, not present in the IBM Telco Customer Churn dataset"
+B,Month-to-month to one-year upgrade for high-ARPU early-tenure customers,upside,0.35,0.4,term_discount,,0.1,0.6,12,"BA modeling assumption, not present in the IBM Telco Customer Churn dataset"
+C,Fiber-optic first-90-day onboarding and Tech Support / Online Security bundle,conservative,0.4,0.12,onboarding_bundle,40.0,,0.6,12,"BA modeling assumption, not present in the IBM Telco Customer Churn dataset"
+C,Fiber-optic first-90-day onboarding and Tech Support / Online Security bundle,base,0.6,0.2,onboarding_bundle,40.0,,0.6,12,"BA modeling assumption, not present in the IBM Telco Customer Churn dataset"
+C,Fiber-optic first-90-day onboarding and Tech Support / Online Security bundle,upside,0.75,0.3,onboarding_bundle,40.0,,0.6,12,"BA modeling assumption, not present in the IBM Telco Customer Churn dataset"
