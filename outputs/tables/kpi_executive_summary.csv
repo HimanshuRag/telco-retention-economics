@@ -1,0 +1,2 @@
+customers,active_customers,churned_customers,churn_rate_pct,total_mrr,active_mrr,churned_mrr_lost,total_arr,churned_arr_lost,pct_of_mrr_lost_to_churn,arpu_all,arpu_churned,arpu_active,total_charges_billed,total_charges_imputed_rows
+7043,5174,1869,26.537,456116.6,316985.75,139130.85,5473399.2,1669570.2,30.5034,64.7617,74.4413,61.2651,16056168.7,11

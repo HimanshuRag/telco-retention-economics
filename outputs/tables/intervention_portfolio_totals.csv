@@ -1,0 +1,4 @@
+scope,scenario,assigned_active_customers,adopters,avoided_churners,monthly_mrr_saved,annual_arr_saved,program_cost,annual_contribution_saved,net_benefit,roi_pct,payback_months
+portfolio_deduplicated,conservative,1384,343.9,19.8011,1500.93,18011.12,8254.18,10806.67,2552.49,30.92,9.17
+portfolio_deduplicated,base,1384,548.0,54.3125,4103.65,49243.85,13216.14,29546.31,16330.17,123.56,5.37
+portfolio_deduplicated,upside,1384,747.2,103.0285,7780.77,93369.26,17982.1,56021.56,38039.46,211.54,3.85
