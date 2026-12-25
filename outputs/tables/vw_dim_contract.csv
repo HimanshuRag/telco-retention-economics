@@ -1,0 +1,4 @@
+contract_key,contract_name,contract_term_months,commitment_type
+1,Month-to-month,1,No commitment
+2,One year,12,Term commitment
+3,Two year,24,Term commitment
