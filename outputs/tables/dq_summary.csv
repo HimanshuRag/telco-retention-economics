@@ -1,0 +1,2 @@
+raw_rows,raw_columns,distinct_customers,blank_total_charges,tenure_zero_customers,blank_total_charges_and_tenure_zero,blank_total_charges_still_active,monthly_charges_of_imputed_rows,total_charges_after_imputation,staged_rows
+7043,21,7043,11,11,11,11,455.6,16056168.7,7043

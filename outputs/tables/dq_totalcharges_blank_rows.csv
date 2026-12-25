@@ -1,0 +1,12 @@
+customer_id,tenure_months,contract,payment_method,monthly_charges,total_charges_raw,total_charges_clean,total_charges_imputed_flag,churn
+1371-DWPAZ,0,Two year,Credit card (automatic),56.05,,0.0,1,No
+2520-SGTTA,0,Two year,Mailed check,20.0,,0.0,1,No
+2775-SEFEE,0,Two year,Bank transfer (automatic),61.9,,0.0,1,No
+2923-ARZLG,0,One year,Mailed check,19.7,,0.0,1,No
+3115-CZMZD,0,Two year,Mailed check,20.25,,0.0,1,No
+3213-VVOLG,0,Two year,Mailed check,25.35,,0.0,1,No
+4075-WKNIU,0,Two year,Mailed check,73.35,,0.0,1,No
+4367-NUYAO,0,Two year,Mailed check,25.75,,0.0,1,No
+4472-LVYGI,0,Two year,Bank transfer (automatic),52.55,,0.0,1,No
+5709-LVOEQ,0,Two year,Mailed check,80.85,,0.0,1,No
+7644-OMVMY,0,Two year,Mailed check,19.85,,0.0,1,No

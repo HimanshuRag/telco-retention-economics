@@ -1,0 +1,2 @@
+intervention_id,intervention_name,high_arpu_threshold_monthly_charges,segment_customers,eligible_active_customers,churned_customers,baseline_churn_rate_pct,eligible_active_mrr,eligible_active_arpu,churned_mrr_lost
+B,"Month-to-month to one-year upgrade, high-ARPU early tenure",70.35,816,247,569,69.7304,20261.5,82.0304,48052.15

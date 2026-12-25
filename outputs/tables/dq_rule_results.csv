@@ -1,0 +1,20 @@
+rule_id,dimension,rule_description,failed_records,severity,status
+DQ-01,Completeness,"Raw row count equals 7,043",0,Critical,PASS
+DQ-02,Completeness,Raw column count equals 21,0,Critical,PASS
+DQ-03,Uniqueness,customerID is unique,0,Critical,PASS
+DQ-04,Completeness,customerID is populated,0,Critical,PASS
+DQ-05,Validity,tenure is an integer between 0 and 72,0,High,PASS
+DQ-06,Validity,MonthlyCharges is numeric and greater than 0,0,High,PASS
+DQ-07,Validity,TotalCharges is numeric whenever it is populated,0,High,PASS
+DQ-08,Completeness,TotalCharges is blank (known source defect),11,Informational,EXPLAINED
+DQ-09,Consistency,Every blank TotalCharges belongs to tenure = 0,0,High,PASS
+DQ-10,Consistency,Every tenure = 0 customer has blank TotalCharges,0,High,PASS
+DQ-11,Consistency,Every tenure = 0 customer is still active (Churn = No),0,Medium,PASS
+DQ-12,Validity,Churn is Yes or No,0,Critical,PASS
+DQ-13,Validity,SeniorCitizen is 0 or 1,0,Medium,PASS
+DQ-14,Validity,Contract is one of the three known terms,0,High,PASS
+DQ-15,Validity,PaymentMethod is one of the four known methods,0,High,PASS
+DQ-16,Validity,"InternetService is DSL, Fiber optic or No",0,High,PASS
+DQ-17,Consistency,"Internet add-ons say ""No internet service"" exactly when InternetService = No",0,Medium,PASS
+DQ-18,Consistency,"MultipleLines = ""No phone service"" exactly when PhoneService = No",0,Medium,PASS
+DQ-19,Consistency,Reported TotalCharges is within 25% of tenure x MonthlyCharges (billing drift check),27,Informational,REVIEW
