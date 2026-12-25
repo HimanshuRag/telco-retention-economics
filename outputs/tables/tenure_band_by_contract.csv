@@ -1,0 +1,18 @@
+contract,tenure_band,customers,churned_customers,snapshot_churn_share_pct,churned_mrr_lost
+Month-to-month,1-6 months,1413,780,55.2017,49681.3
+Month-to-month,7-12 months,581,244,41.9966,18620.15
+Month-to-month,13-24 months,737,278,37.7205,21980.3
+Month-to-month,25-48 months,802,264,32.9177,22557.0
+Month-to-month,49-72 months,342,89,26.0234,8008.35
+One year,"0 - New, not yet billed",1,0,0.0,0.0
+One year,1-6 months,38,4,10.5263,214.8
+One year,7-12 months,85,9,10.5882,438.0
+One year,13-24 months,197,16,8.1218,1101.35
+One year,25-48 months,518,55,10.6178,4521.35
+One year,49-72 months,634,82,12.9338,7842.95
+Two year,"0 - New, not yet billed",10,0,0.0,0.0
+Two year,1-6 months,19,0,0.0,0.0
+Two year,7-12 months,39,0,0.0,0.0
+Two year,13-24 months,90,0,0.0,0.0
+Two year,25-48 months,274,6,2.1898,384.15
+Two year,49-72 months,1263,42,3.3254,3781.15

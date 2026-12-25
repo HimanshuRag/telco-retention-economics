@@ -1,0 +1,7 @@
+view_name,row_count
+vw_dim_customer,7043
+vw_dim_contract,3
+vw_dim_payment_method,4
+vw_dim_internet_service,3
+vw_dim_tenure_band,6
+vw_fact_subscription,7043
