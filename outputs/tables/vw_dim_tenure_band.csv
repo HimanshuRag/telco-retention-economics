@@ -1,0 +1,7 @@
+tenure_band_key,tenure_band,tenure_min,tenure_max
+0,"0 - New, not yet billed",0,0
+1,1-6 months,1,6
+2,7-12 months,7,12
+3,13-24 months,13,24
+4,25-48 months,25,48
+5,49-72 months,49,72

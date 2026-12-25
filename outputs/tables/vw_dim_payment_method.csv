@@ -1,0 +1,5 @@
+payment_method_key,payment_method_name,payment_channel,electronic_check_flag
+1,Bank transfer (automatic),Auto-pay,0
+2,Credit card (automatic),Auto-pay,0
+3,Electronic check,Manual,1
+4,Mailed check,Manual,0

@@ -1,0 +1,174 @@
+// =============================================================================
+// Power BI DAX measure pack
+// Telco Retention Economics — Himanshu Raghav
+// Model tables are the star-schema views exported by sql/06_powerbi_star_schema_views.sql:
+//   vw_fact_subscription, vw_dim_customer, vw_dim_contract,
+//   vw_dim_payment_method, vw_dim_internet_service, vw_dim_tenure_band
+// Import the matching CSVs from outputs/tables/.
+// =============================================================================
+
+// ----- Volume and churn -----
+
+Customers =
+COUNTROWS ( vw_fact_subscription )
+
+Active Customers =
+CALCULATE (
+    [Customers],
+    vw_fact_subscription[churn_flag] = 0
+)
+
+Churned Customers =
+CALCULATE (
+    [Customers],
+    vw_fact_subscription[churn_flag] = 1
+)
+
+Churn Rate =
+DIVIDE ( [Churned Customers], [Customers] )
+
+// ----- Recurring revenue -----
+
+Total MRR =
+SUM ( vw_fact_subscription[mrr] )
+
+Active MRR =
+SUM ( vw_fact_subscription[active_mrr] )
+
+Churned MRR Lost =
+SUM ( vw_fact_subscription[churned_mrr] )
+
+Total ARR =
+[Total MRR] * 12
+
+Churned ARR Lost =
+[Churned MRR Lost] * 12
+
+MRR Lost Share =
+DIVIDE ( [Churned MRR Lost], [Total MRR] )
+
+ARPU =
+AVERAGE ( vw_fact_subscription[monthly_charges] )
+
+ARPU Churned =
+CALCULATE (
+    [ARPU],
+    vw_fact_subscription[churn_flag] = 1
+)
+
+ARPU Active =
+CALCULATE (
+    [ARPU],
+    vw_fact_subscription[churn_flag] = 0
+)
+
+Share of Churned MRR =
+DIVIDE (
+    [Churned MRR Lost],
+    CALCULATE ( [Churned MRR Lost], ALL ( vw_dim_contract ), ALL ( vw_dim_payment_method ), ALL ( vw_dim_internet_service ), ALL ( vw_dim_tenure_band ) )
+)
+
+// ----- Data quality -----
+
+TotalCharges Imputed Rows =
+SUM ( vw_fact_subscription[total_charges_imputed_flag] )
+
+Total Charges Billed =
+SUM ( vw_fact_subscription[total_charges] )
+
+// ----- Payment and contract friction -----
+
+Electronic Check Customers =
+CALCULATE (
+    [Customers],
+    vw_dim_payment_method[electronic_check_flag] = 1
+)
+
+Electronic Check Churn Rate =
+CALCULATE (
+    [Churn Rate],
+    vw_dim_payment_method[electronic_check_flag] = 1
+)
+
+Auto-pay Churn Rate =
+CALCULATE (
+    [Churn Rate],
+    vw_dim_payment_method[payment_channel] = "Auto-pay"
+)
+
+Manual Payment Churn Rate =
+CALCULATE (
+    [Churn Rate],
+    vw_dim_payment_method[payment_channel] = "Manual"
+)
+
+Month-to-Month Churn Rate =
+CALCULATE (
+    [Churn Rate],
+    vw_dim_contract[contract_name] = "Month-to-month"
+)
+
+Month-to-Month Share of Churned MRR =
+DIVIDE (
+    CALCULATE ( [Churned MRR Lost], vw_dim_contract[contract_name] = "Month-to-month" ),
+    CALCULATE ( [Churned MRR Lost], ALL ( vw_dim_contract ) )
+)
+
+// ----- Intervention eligibility (active customers only) -----
+
+Eligible Active A Auto-pay Migration =
+SUM ( vw_fact_subscription[eligible_intervention_a] )
+
+Eligible Active B Contract Upgrade =
+SUM ( vw_fact_subscription[eligible_intervention_b] )
+
+Eligible Active C Fiber Onboarding =
+SUM ( vw_fact_subscription[eligible_intervention_c] )
+
+Eligible Active Any Intervention =
+COUNTROWS (
+    FILTER (
+        vw_fact_subscription,
+        vw_fact_subscription[eligible_intervention_a] = 1
+            || vw_fact_subscription[eligible_intervention_b] = 1
+            || vw_fact_subscription[eligible_intervention_c] = 1
+    )
+)
+
+Eligible Active MRR A =
+CALCULATE (
+    [Active MRR],
+    vw_fact_subscription[eligible_intervention_a] = 1
+)
+
+// ----- Service protection -----
+
+Fiber Churn Rate =
+CALCULATE (
+    [Churn Rate],
+    vw_dim_internet_service[internet_service_name] = "Fiber optic"
+)
+
+No Tech Support Churn Rate =
+CALCULATE (
+    [Churn Rate],
+    vw_fact_subscription[tech_support] = "No"
+)
+
+Tech Support Churn Rate =
+CALCULATE (
+    [Churn Rate],
+    vw_fact_subscription[tech_support] = "Yes"
+)
+
+No Online Security Churn Rate =
+CALCULATE (
+    [Churn Rate],
+    vw_fact_subscription[online_security] = "No"
+)
+
+Online Security Churn Rate =
+CALCULATE (
+    [Churn Rate],
+    vw_fact_subscription[online_security] = "Yes"
+)
