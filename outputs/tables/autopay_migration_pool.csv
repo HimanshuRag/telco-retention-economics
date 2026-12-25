@@ -1,0 +1,2 @@
+intervention_id,intervention_name,electronic_check_customers,eligible_active_customers,churned_customers,baseline_churn_rate_pct,eligible_active_mrr,eligible_active_arpu,churned_mrr_lost,autopay_churn_rate_pct
+A,Electronic check to auto-pay migration,2365,1294,1071,45.2854,96056.25,74.232,84288.75,15.9817

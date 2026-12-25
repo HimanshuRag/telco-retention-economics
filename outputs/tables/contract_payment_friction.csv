@@ -1,0 +1,13 @@
+contract,payment_method,payment_channel,customers,churned_customers,churn_rate_pct,churn_rate_vs_portfolio_pp,arpu,churned_mrr_lost,active_mrr
+Month-to-month,Electronic check,Manual,1850,994,53.7297,27.1927,74.9895,77315.6,61414.95
+Month-to-month,Bank transfer (automatic),Auto-pay,589,201,34.1256,7.5886,69.0854,15151.95,25539.35
+Month-to-month,Credit card (automatic),Auto-pay,543,178,32.7808,6.2439,67.6788,13335.15,23414.45
+Month-to-month,Mailed check,Manual,893,282,31.5789,5.042,46.0501,15044.4,26078.3
+One year,Electronic check,Manual,347,64,18.4438,-8.0932,79.0952,5826.8,21619.25
+One year,Credit card (automatic),Auto-pay,398,41,10.3015,-16.2355,67.9724,3544.65,23508.35
+One year,Bank transfer (automatic),Auto-pay,391,38,9.7187,-16.8183,67.4841,3127.15,23259.15
+Two year,Electronic check,Manual,168,13,7.7381,-18.7989,84.3357,1146.35,13022.05
+One year,Mailed check,Manual,337,23,6.8249,-19.7121,44.3064,1619.85,13311.4
+Two year,Bank transfer (automatic),Auto-pay,564,19,3.3688,-23.1682,65.0139,1812.8,34855.05
+Two year,Credit card (automatic),Auto-pay,581,13,2.2375,-24.2995,64.4221,1066.8,36362.45
+Two year,Mailed check,Manual,382,3,0.7853,-25.7516,38.5873,139.35,14601.0
